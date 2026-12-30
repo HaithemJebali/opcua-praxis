@@ -1,0 +1,31 @@
+__pycache__/
+.pytest_cache/
+*.log
+*.db
+# Schlüssel und Zertifikate erzeugt pki_erzeugen.py
+*.pem
+*.der
+*.crt
+*.csr
+*.srl
+kapitel13/loesungen/ca/
+kapitel13/loesungen/vertraut_ca/
+kapitel14/loesungen/konten.json
+# open62541 und übersetzte Programme erzeugt c/bauen.sh bzw. make
+c/build-open62541/
+c/open62541.c
+c/open62541.h
+c/open62541.o
+c/lese
+c/pubsub_empfang
+kapitel15/loesungen/pubsub_empfang_writer2
+kapitel16/server
+kapitel16/client
+kapitel16/loesungen/server_uebungen
+kapitel16/loesungen/client_uebungen
+# node-opcua
+gegenprobe/node_modules/
+gegenprobe/pki-node/
+# erzeugte NodeSet-Dateien
+kapitel08/abfuellstation.xml
+kapitel08/loesungen/modell_komplett.xml
